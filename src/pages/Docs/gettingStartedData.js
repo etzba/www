@@ -113,7 +113,7 @@ const LICENSE = `
 LIMITED TIME PROPRIETARY SOFTWARE LICENSE
 
 Software Name: etz
-Software Version: v0.0.4
+Software Version: v0.0.5
 License Termination: 31/12/2027
 Copyright (c) 2023 Nadav Ben Mazia (etzba)
 

@@ -14,7 +14,6 @@ const HomePage = () => {
             className="home-logo"
           />
           <h1>etz</h1>
-          <br></br>
           <p>Test your service performance under stress</p>
           <div className="hero-button">
             <SmallLinkBox
@@ -30,8 +29,8 @@ const HomePage = () => {
           </div>
         </div>
         <div className="slide">
-          <h3>Simple, fast and straight to the point</h3>
           <br></br>
+          <h3>Simple, fast and straight to the point</h3>
           <br></br>
           <div>
             <div className="code-container-home">
@@ -43,7 +42,6 @@ const HomePage = () => {
               </pre>
             </div>
           </div>
-          <br></br>
           <br></br>
           <p>Easy to create load tests, extendable with YAML for complex cases</p>
           <br></br>
@@ -71,7 +69,6 @@ const HomePage = () => {
         </div>
         <div className="hero">
           <h3>Everything you need from a load test to find about service performance issues</h3>
-          <br></br>
           <div>
             <div className="code-container-home-yaml">
               <pre className="code-snippet-home-yaml">
@@ -93,9 +90,15 @@ const HomePage = () => {
           </div>
           <br></br>
           <h4>
-            Did you ever wish for a tool that is easy to set and catch product
-            release issues?
+            Follow the docs to find how to implement it in your environment
           </h4>
+          <div className="hero-button">
+            <SmallLinkBox
+              title="Getting started"
+              path="/docs/start"
+              className="small-box-link"
+            />
+            </div>
           <br></br>
         </div>
       </div>

@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-export default function UseScrollTop() {
+const ScrollToTop = () => {
   const location = useLocation();
 
   useEffect(() => {
@@ -10,3 +10,5 @@ export default function UseScrollTop() {
 
   return null;
 }
+
+export default ScrollToTop;
