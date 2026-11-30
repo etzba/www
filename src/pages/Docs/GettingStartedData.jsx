@@ -212,7 +212,7 @@ const Install = () => {
               <CodeBlock
                 type="term"
                 code={
-                  "wget https://raw.githubusercontent.com/etzba/etz/master/v0.0.4/etzba_linux_amd64_v1/etz"
+                  "wget https://raw.githubusercontent.com/etzba/etz/master/v0.0.5/etzba_linux_amd64_v1/etz"
                 }
               />
               <p>Move the binary to bin directory:</p>
@@ -236,8 +236,8 @@ const Install = () => {
               </p>
               <CodeBlock
                 type="term"
-                code={`curl -LO https://raw.githubusercontent.com/etzba/etz/master/v0.0.4/etzba_linux_amd64_v1/etz
-curl -LO https://raw.githubusercontent.com/etzba/etz/master/v0.0.4/etzba_linux_amd64_v1/etz.sig
+                code={`curl -LO https://raw.githubusercontent.com/etzba/etz/master/v0.0.5/etzba_linux_amd64_v1/etz
+curl -LO https://raw.githubusercontent.com/etzba/etz/master/v0.0.5/etzba_linux_amd64_v1/etz.sig
 curl -LO https://raw.githubusercontent.com/etzba/etz/master/pubkey.asc
 
 gpg --import pubkey.asc

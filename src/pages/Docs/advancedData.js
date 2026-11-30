@@ -1,5 +1,5 @@
 const BuiltInGolangTemplatesFunctions = {
-  titles: ["Function", "Syntax", "Description"],
+  titles: ["Function", "Description", "Examples"],
   items: [
     {
       name: "makeAnySlice",

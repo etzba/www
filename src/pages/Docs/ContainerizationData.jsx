@@ -217,7 +217,7 @@ spec:
     spec:
       containers:
       - name: etz
-        image: etzba/etz:v0.0.4
+        image: etzba/etz:v0.0.5
         command: [ "etz" ]
         args:
         - "--url=https://etzba.com"

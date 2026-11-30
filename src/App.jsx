@@ -8,6 +8,7 @@ import { EtzDocsItems } from "./routes/etzDocsItems";
 import { HeaderItems } from "./routes/headerItems";
 import UseMediaQuery from "./utils/media";
 import HomePage from "./pages/Home/HomePage";
+import ScrollToTop from "./utils/ScrollToTop";
 
 const App = () => {
   const isMobile = UseMediaQuery("(max-width: 768px)");
@@ -16,6 +17,7 @@ const App = () => {
     <Header items={HeaderItems} isMobile={isMobile} />
       <div className="layout">
         <div className="content">
+          <ScrollToTop />
           <Routes>
             <Route path="/">
               <Route path="" element={<Navigate to="/home" replace />} />
